@@ -21,7 +21,7 @@ export function FunnelOffers() {
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {o.tiers.map((tier) => (
             <div key={tier.name}
-              className={`relative flex flex-col rounded-2xl border p-7 ${tier.featured ? "border-[var(--rl-red)] bg-[var(--rl-surface)] shadow-[0_30px_60px_-40px_rgba(200,50,31,0.5)]" : "border-[var(--rl-line)] bg-[var(--rl-surface)]"}`}>
+              className={`relative flex flex-col rounded-2xl border p-7 ${tier.featured ? "border-[var(--rl-red)] bg-[var(--rl-surface)] shadow-[0_30px_60px_-40px_rgba(70,21,26,0.45)]" : "border-[var(--rl-line)] bg-[var(--rl-surface)]"}`}>
               {tier.featured ? (
                 <span className="absolute -top-3 left-7 rounded-full bg-[var(--rl-red)] px-3 py-1 text-[11px] font-medium text-[var(--rl-bg)]">{o.badge}</span>
               ) : null}

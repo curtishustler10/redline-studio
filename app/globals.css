@@ -119,3 +119,9 @@ body {
 @keyframes rl-scroll-desk{0%,10%{transform:translateY(0)}100%{transform:translateY(calc(-100% + 625px))}}
 @keyframes rl-scroll-phone{0%,12%{transform:translateY(0)}70%,100%{transform:translateY(calc(-100% + 590px))}}
 @media (prefers-reduced-motion: reduce){.rl-browser-view img,.rl-phone-screen img{animation:none}}
+
+/* Admin is a tool, not the brand: system UI font everywhere inside it (Curtis, 2026-12-07). */
+.admin-ui, .admin-ui * {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Lato, "Helvetica Neue", Arial, sans-serif !important;
+  letter-spacing: normal;
+}

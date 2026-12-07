@@ -7,5 +7,12 @@ export const metadata: Metadata = {
 };
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
-  return <div className="min-h-screen bg-[#FBF6EE] text-[#1E1A17] font-sans">{children}</div>;
+  // Admin = tool, not brand: system UI font (Curtis, 2026-12-07), plain light background.
+  return (
+    <div
+      className="admin-ui min-h-screen bg-[#FAF7F5] text-[#1E1A17]"
+    >
+      {children}
+    </div>
+  );
 }

@@ -1,5 +1,6 @@
 import { FunnelNav } from "@/components/funnel/nav";
 import { FunnelHero } from "@/components/funnel/hero";
+import { FunnelServices } from "@/components/funnel/services";
 import { FunnelDiagnostic } from "@/components/funnel/diagnostic";
 import { FunnelBriques } from "@/components/funnel/briques";
 import { FunnelSimulator } from "@/components/funnel/simulator";
@@ -17,9 +18,10 @@ export default function Home() {
       {/* isolate: the scroll thread sits at z -10, above the page background, under the content. */}
       <main className="relative isolate">
         <ScrollThread />
-        {/* Proof and offers right after the promise: visitors from a prospection email
+        {/* The three service families right after the promise, then proof and offers: visitors from a prospection email
             decide on these two; the diagnostic and simulator follow for the curious. */}
         <FunnelHero />
+        <FunnelServices />
         <FunnelCases />
         <FunnelOffers />
         <FunnelDiagnostic />

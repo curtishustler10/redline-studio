@@ -7,10 +7,10 @@ const fr = {
     portal: "Mon projet",
   },
   hero: {
-    kicker: "Agence digitale · e-commerce & marques",
+    kicker: "Agence digitale · sites, présence en ligne, outils de gestion",
     titleA: "Des visiteurs, des paniers,",
     titleB: "et pas assez de\u00A0ventes\u00A0?",
-    sub: "Pages produit, emails automatiques, site, publicité : nous trouvons l'endroit précis où vos clientes décrochent, et nous le réparons. Audit offert sous 48\u00A0h.",
+    sub: "Nous faisons des sites où vos clients réservent, commandent ou demandent un devis tout seuls, une présence en ligne qui mène au bon endroit, et les outils pour tout suivre sans tableau à la main. Audit offert sous 48\u00A0h.",
     cta: "Commencer le diagnostic",
     chips: ["2 minutes", "Gratuit", "Résultat immédiat"],
     note: "tirez le fil",
@@ -210,6 +210,29 @@ const fr = {
       { n: "08", title: "Suivi", body: "Nous mesurons, ajustons, et restons votre interlocuteur." },
     ],
   },
+  services: {
+    kicker: "Ce que nous faisons",
+    title: "Trois familles, un seul but\u00A0: que vos clients passent à l'action.",
+    families: [
+      {
+        name: "Des sites qui font agir le client",
+        body: "Pas une simple vitrine\u00A0: un site où le client réserve, loue, commande ou demande un devis, tout seul, à n'importe quelle heure.",
+        examples: ["Réserver une table ou un soin", "Louer un véhicule", "Commander à emporter", "Demander un devis"],
+      },
+      {
+        name: "Une présence en ligne propre",
+        body: "Une fiche Google à jour, et des liens Instagram et Facebook qui mènent au bon endroit, pas à une page morte.",
+        examples: ["Horaires, téléphone, photos à jour", "Lien en bio qui ouvre la réservation", "Avis Google mis en avant"],
+      },
+      {
+        name: "Des outils de gestion",
+        body: "Des logiciels qui font gagner du temps\u00A0: vos réservations, vos véhicules, vos commandes et vos clients au même endroit, sans tableau à la main.",
+        examples: ["Planning des réservations", "Suivi des véhicules", "Fichier clients à vous", "Commandes et factures"],
+      },
+    ],
+    note: "Tout est à vous\u00A0: le site, l'outil et votre fichier clients. Vous pouvez vous en servir pour vos publicités.",
+    casesLink: "Voir nos réalisations",
+  },
   offers: {
     kicker: "Nos offres e-commerce",
     title: "Trois chantiers précis, livrés en 10 jours.",
@@ -284,10 +307,10 @@ const en = {
     portal: "My project",
   },
   hero: {
-    kicker: "Digital agency · e-commerce & brands",
+    kicker: "Digital agency · websites, online presence, management tools",
     titleA: "Visitors, carts,",
     titleB: "and not enough sales?",
-    sub: "Product pages, automated emails, website, ads: we find the exact point where your customers drop off, and we fix it. Free audit within 48\u00A0h.",
+    sub: "We build websites where your customers book, order or ask for a quote on their own, an online presence that leads to the right place, and the tools to track it all without spreadsheets. Free audit within 48\u00A0h.",
     cta: "Start the diagnostic",
     chips: ["2 minutes", "Free", "Instant result"],
     note: "pull the thread",
@@ -486,6 +509,29 @@ const en = {
       { n: "07", title: "Acquisition", body: "Targeted ads to prime traffic." },
       { n: "08", title: "Follow-up", body: "We measure, adjust, and stay your point of contact." },
     ],
+  },
+  services: {
+    kicker: "What we do",
+    title: "Three families, one goal: getting your customers to act.",
+    families: [
+      {
+        name: "Websites that get customers to act",
+        body: "Not just a shop window: a site where customers book, rent, order or ask for a quote on their own, at any hour.",
+        examples: ["Book a table or a treatment", "Rent a vehicle", "Order takeaway", "Ask for a quote"],
+      },
+      {
+        name: "A clean online presence",
+        body: "An up-to-date Google profile, and Instagram and Facebook links that lead to the right place, not a dead page.",
+        examples: ["Hours, phone, photos up to date", "Bio link that opens booking", "Google reviews front and centre"],
+      },
+      {
+        name: "Management tools",
+        body: "Software that saves time: your bookings, vehicles, orders and customers in one place, no spreadsheets.",
+        examples: ["Booking calendar", "Vehicle tracking", "A customer file you own", "Orders and invoices"],
+      },
+    ],
+    note: "It's all yours: the site, the tool and your customer file. You can use it for your ads.",
+    casesLink: "See our work",
   },
   offers: {
     kicker: "Our e-commerce offers",
