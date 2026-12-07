@@ -8,8 +8,8 @@ const fr = {
   },
   hero: {
     kicker: "Agence digitale · sites, présence en ligne, outils de gestion",
-    titleA: "Des visiteurs, des paniers,",
-    titleB: "et pas assez de\u00A0ventes\u00A0?",
+    titleA: "Vos clients agissent seuls,",
+    titleB: "vous suivez\u00A0tout.",
     sub: "Nous faisons des sites où vos clients réservent, commandent ou demandent un devis tout seuls, une présence en ligne qui mène au bon endroit, et les outils pour tout suivre sans tableau à la main. Audit offert sous 48\u00A0h.",
     cta: "Commencer le diagnostic",
     chips: ["2 minutes", "Gratuit", "Résultat immédiat"],
@@ -192,6 +192,7 @@ const fr = {
     items: [
       { name: "Maya's Hair Products", slug: "mayas-hair", sector: "Soins capillaires · e-commerce", image: "/projets/maya-hair.webp", url: "https://mayahairproducts.com/", result: "ROAS 5,6x dès le premier mois", summary: "De bons produits sur un thème générique, et de la publicité achetée sans savoir si elle rapportait. Nous avons refait la boutique, puis repris les campagnes Meta.", changes: ["Thème Shopify sur-mesure, aux couleurs du logo", "Achat par problème capillaire dès l'accueil", "Campagnes pilotées sur les nouvelles clientes, pas sur le réachat"] },
       { name: "Movaé Flow", slug: "movae-flow", sector: "Institut de beauté · Calvados", image: "/projets/movae-flow.webp", url: "https://movaeflow.com/", result: "Réservation, caisse et fidélité dans un seul outil", summary: "Une cinquantaine de soins aux durées différentes, sans outil pour les réserver. Nous avons construit l'application complète, en production depuis juin 2026.", changes: ["Rendez-vous pris 24 h/24, même institut fermé", "Plus de double réservation ni de créneau intenable", "Fidélité dans Apple et Google Wallet, cartes cadeaux vendues en ligne"] },
+      { name: "Auto Rent Moorea", sector: "Location de voitures · Polynésie française", image: "/projets/auto-rent-moorea.webp", url: "https://www.autorentmoorea.com/", result: "Le site de réservation et l'outil de gestion, à la place de Planyo", summary: "Un loueur de voitures, de la citadine au mini-van 9\u00A0places, qui gérait tout dans Planyo. Nous avons construit le site où le client réserve et paie son acompte, et le back-office qui fait tourner l'agence.", changes: ["Réservation en ligne en quatre étapes, pièces déposées depuis l'e-mail de confirmation", "Tout le parc sur une vue horaire, chevauchements signalés en rouge", "Contrat signé sur iPad au comptoir, facture reprise de la réservation"] },
       { name: "Mystic Essence", slug: "mystic-essence", sector: "Soins & bijoux artisanaux · e-commerce", image: "/projets/mystic-essence.webp", url: "https://mysticessence.com.au/", result: "Boutique refondue après un audit de conversion en 10 points", summary: "Des produits qui se vendent par l'histoire et la matière, sur un thème standard. Le budget publicitaire partait avant que la boutique soit prête à vendre.", changes: ["Thème Shopify retravaillé pour la marque", "Fiche produit et panier corrigés : confiance, paiement, livraison offerte", "Publicité recadrée : contenu et reciblage avant le trafic froid"] },
       { name: "Baroude et Recettes", sector: "Savonnerie artisanale · Île-de-France", image: "/projets/baroude-et-recettes.webp", url: "https://baroudeetrecettes.fr/", result: "Boutique, ateliers et histoire de marque réunis", summary: "Une savonnerie à froid qui vend en ligne et anime des ateliers de fabrication. Nous avons réuni la boutique et la vitrine de la marque au même endroit.", changes: ["Boutique en ligne", "Ateliers de fabrication mis en avant", "Contenu de marque : valeurs, fabrication, conseils"] },
     ],
@@ -308,8 +309,8 @@ const en = {
   },
   hero: {
     kicker: "Digital agency · websites, online presence, management tools",
-    titleA: "Visitors, carts,",
-    titleB: "and not enough sales?",
+    titleA: "Your customers act on their own,",
+    titleB: "you keep track of\u00A0it\u00A0all.",
     sub: "We build websites where your customers book, order or ask for a quote on their own, an online presence that leads to the right place, and the tools to track it all without spreadsheets. Free audit within 48\u00A0h.",
     cta: "Start the diagnostic",
     chips: ["2 minutes", "Free", "Instant result"],
@@ -492,6 +493,7 @@ const en = {
     items: [
       { name: "Maya's Hair Products", slug: "mayas-hair", sector: "Hair care · e-commerce", image: "/projets/maya-hair.webp", url: "https://mayahairproducts.com/", result: "5.6x ROAS from the first month", summary: "Good products on a generic theme, and ads bought without knowing whether they paid. We rebuilt the store, then took over the Meta campaigns.", changes: ["Custom Shopify theme in the logo's colours", "Shop by hair concern from the home page", "Campaigns steered on new customers, not repeat buyers"] },
       { name: "Movaé Flow", slug: "movae-flow", sector: "Beauty salon · Normandy, France", image: "/projets/movae-flow.webp", url: "https://movaeflow.com/", result: "Booking, till and loyalty in one tool", summary: "Around fifty treatments with different durations, and no tool to book them. We built the full app, in production since June 2026.", changes: ["Bookings 24/7, even when the salon is closed", "No more double bookings or impossible slots", "Loyalty in Apple and Google Wallet, gift cards sold online"] },
+      { name: "Auto Rent Moorea", sector: "Car rental · French Polynesia", image: "/projets/auto-rent-moorea.webp", url: "https://www.autorentmoorea.com/", result: "The booking site and the management tool, in place of Planyo", summary: "A car rental agency, from city cars to 9-seat minivans, that ran everything in Planyo. We built the site where customers book and pay their deposit, and the back office that runs the agency.", changes: ["Four-step online booking, documents uploaded from the confirmation email", "The whole fleet on an hourly view, overlaps flagged in red", "Contract signed on iPad at the counter, invoice built from the booking"] },
       { name: "Mystic Essence", slug: "mystic-essence", sector: "Artisan skincare & jewellery · e-commerce", image: "/projets/mystic-essence.webp", url: "https://mysticessence.com.au/", result: "Store rebuilt after a 10-point conversion audit", summary: "Products that sell through story and material, on a stock theme. The ad budget was spent before the store was ready to sell.", changes: ["Shopify theme reworked for the brand", "Product page and cart fixed: trust, payment, free shipping", "Ads refocused: content and retargeting before cold traffic"] },
       { name: "Baroude et Recettes", sector: "Artisan soap maker · Paris region", image: "/projets/baroude-et-recettes.webp", url: "https://baroudeetrecettes.fr/", result: "Shop, workshops and brand story in one place", summary: "A cold-process soap maker that sells online and runs soap-making workshops. We brought the shop and the brand's showcase together.", changes: ["Online shop", "Soap-making workshops up front", "Brand content: values, craft, advice"] },
     ],
