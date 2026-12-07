@@ -62,7 +62,7 @@ export function FunnelHero() {
                   track("quiz_start");
                   setOpen(true);
                 }}
-                className="rounded-full bg-[var(--rl-red)] px-7 py-3.5 font-semibold text-white transition-colors hover:bg-[var(--rl-red-hover)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--rl-red)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--rl-bg)]"
+                className="rounded-full bg-[var(--rl-red)] px-7 py-3.5 font-semibold text-[var(--rl-bg)] transition-colors hover:bg-[var(--rl-red-hover)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--rl-red)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--rl-bg)]"
               >
                 {t.hero.cta}
               </button>

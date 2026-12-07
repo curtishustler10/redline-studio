@@ -95,7 +95,7 @@ export function FunnelSimulator() {
                 aria-pressed={mode === m}
                 onClick={() => setMode(m)}
                 className={`px-4 py-1.5 rounded-full transition-colors ${
-                  mode === m ? "bg-[var(--rl-red)] text-white" : "text-[var(--rl-muted)] hover:text-[var(--rl-ink)]"
+                  mode === m ? "bg-[var(--rl-red)] text-[var(--rl-bg)]" : "text-[var(--rl-muted)] hover:text-[var(--rl-ink)]"
                 }`}
               >
                 {t.simulator.modes[m]}

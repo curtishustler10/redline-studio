@@ -23,7 +23,7 @@ export function FunnelOffers() {
             <div key={tier.name}
               className={`relative flex flex-col rounded-2xl border p-7 ${tier.featured ? "border-[var(--rl-red)] bg-[var(--rl-surface)] shadow-[0_30px_60px_-40px_rgba(200,50,31,0.5)]" : "border-[var(--rl-line)] bg-[var(--rl-surface)]"}`}>
               {tier.featured ? (
-                <span className="absolute -top-3 left-7 rounded-full bg-[var(--rl-red)] px-3 py-1 text-[11px] font-medium text-white">{o.badge}</span>
+                <span className="absolute -top-3 left-7 rounded-full bg-[var(--rl-red)] px-3 py-1 text-[11px] font-medium text-[var(--rl-bg)]">{o.badge}</span>
               ) : null}
               <h3 className="font-syne text-xl font-bold">{tier.name}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--rl-muted)]">{tier.tagline}</p>
@@ -57,9 +57,9 @@ export function FunnelOffers() {
         </p>
 
         {/* closing: the free audit, then one booking CTA */}
-        <div id="closing" className="mt-16 text-center rounded-3xl bg-[var(--rl-ink)] text-[var(--rl-bg)] p-10 md:p-14">
-          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-[var(--rl-thread)]">{t.audit.title}</p>
-          <h3 className="mt-4 font-syne text-2xl md:text-4xl font-bold tracking-tight max-w-2xl mx-auto">{t.closing.title}</h3>
+        <div id="closing" className="mt-16 text-center rounded-3xl bg-[var(--rl-bordeaux)] text-[var(--rl-bg)] p-10 md:p-14">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-[var(--rl-rose)]">{t.audit.title}</p>
+          <h3 className="mt-4 font-display text-3xl md:text-5xl leading-[1.02] text-[var(--rl-rose)] max-w-2xl mx-auto">{t.closing.title}</h3>
           <p className="mt-4 opacity-80 max-w-2xl mx-auto leading-relaxed">{t.audit.body}</p>
           <div className="mt-5 flex flex-wrap justify-center gap-2">
             {t.audit.chips.map((c) => (
@@ -69,7 +69,7 @@ export function FunnelOffers() {
           <p className="mt-6 opacity-80 max-w-xl mx-auto text-sm">{t.closing.sub}</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a href={BOOKING_HREF} onClick={() => track("booking_start", { source: "closing" })}
-              className="px-6 py-3 rounded-full bg-[var(--rl-red)] text-white font-medium hover:bg-[var(--rl-red-hover)] transition-colors">
+              className="px-6 py-3 rounded-full bg-[var(--rl-rose)] text-[var(--rl-bordeaux)] font-semibold hover:bg-[var(--rl-bg)] transition-colors">
               {t.closing.primary} →
             </a>
             <button

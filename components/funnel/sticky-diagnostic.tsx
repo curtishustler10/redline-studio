@@ -40,7 +40,7 @@ export function StickyDiagnostic() {
           track("quiz_start", { source: "sticky" });
           window.dispatchEvent(new Event(START_DIAGNOSTIC_EVENT));
         }}
-        className="w-full py-3.5 rounded-full bg-[var(--rl-red)] text-white font-medium shadow-lg shadow-[color-mix(in_srgb,var(--rl-ink)_20%,transparent)] hover:bg-[var(--rl-red-hover)] transition-colors"
+        className="w-full py-3.5 rounded-full bg-[var(--rl-red)] text-[var(--rl-bg)] font-medium shadow-lg shadow-[color-mix(in_srgb,var(--rl-ink)_20%,transparent)] hover:bg-[var(--rl-red-hover)] transition-colors"
       >
         {t.hero.cta} →
       </button>

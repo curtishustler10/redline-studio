@@ -20,7 +20,7 @@ body {
 /* Display = Bricolage Grotesque 800, tight like the posts. The handwritten accent
    (Sacramento) has a tiny x-height: font-size-adjust keeps legacy sizes readable. */
 .font-display, .font-serif, .font-cormorant { letter-spacing: -0.035em; }
-.font-hand { font-size-adjust: ex-height 0.36; line-height: 1.1; }
+.font-hand { font-size-adjust: ex-height 0.55; line-height: 1.1; }
 
 /* The hero thread draws itself once on load (pathLength=1 normalises the dash). */
 .fil-draw {

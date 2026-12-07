@@ -82,7 +82,7 @@ export function FunnelDiagnosticQuiz({ autoStart = false }: { autoStart?: boolea
             <p className="mt-2 text-[var(--rl-muted)] max-w-xl">{q.sub}</p>
             <button
               onClick={() => setPhase("type")}
-              className="mt-6 rounded-full bg-[var(--rl-red)] px-6 py-3 text-sm font-semibold text-white hover:opacity-90 transition-opacity"
+              className="mt-6 rounded-full bg-[var(--rl-red)] px-6 py-3 text-sm font-semibold text-[var(--rl-bg)] hover:opacity-90 transition-opacity"
             >
               {q.start}
             </button>
@@ -150,7 +150,7 @@ export function FunnelDiagnosticQuiz({ autoStart = false }: { autoStart?: boolea
                   >
                     <span
                       className={`grid h-5 w-5 shrink-0 place-items-center rounded-full border text-[10px] ${
-                        selected ? "border-[var(--rl-red)] bg-[var(--rl-red)] text-white" : "border-[var(--rl-line)]"
+                        selected ? "border-[var(--rl-red)] bg-[var(--rl-red)] text-[var(--rl-bg)]" : "border-[var(--rl-line)]"
                       }`}
                     >
                       {String.fromCharCode(65 + i)}
@@ -316,7 +316,7 @@ function LeadForm({
       <button
         type="submit"
         disabled={state === "sending"}
-        className="mt-4 w-full rounded-full bg-[var(--rl-red)] px-6 py-3 text-sm font-semibold text-white hover:opacity-90 transition-opacity disabled:opacity-60"
+        className="mt-4 w-full rounded-full bg-[var(--rl-red)] px-6 py-3 text-sm font-semibold text-[var(--rl-bg)] hover:opacity-90 transition-opacity disabled:opacity-60"
       >
         {state === "sending" ? q.result.sending : q.result.submit}
       </button>

@@ -26,7 +26,7 @@ export function Logo({ className, threadClassName }: { className?: string; threa
       </svg>
       <span>
         <span className="font-display">redline</span>
-        <span className="ml-[0.04em] inline-block -rotate-[4deg] translate-y-[0.12em] font-hand text-[1.15em] leading-none" style={{ fontSizeAdjust: "none" }}>studio</span>
+        <span className="ml-[0.04em] inline-block -rotate-[4deg] translate-y-[0.1em] font-hand text-[1.5em] leading-none" style={{ fontSizeAdjust: "none" }}>studio</span>
       </span>
     </span>
   )
