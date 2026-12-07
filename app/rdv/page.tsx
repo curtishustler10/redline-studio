@@ -43,50 +43,50 @@ async function start(formData: FormData) {
   redirect(`/rdv/${token}`);
 }
 
-const field = "w-full rounded-xl border border-[#E4D8C6] bg-white px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-[#C8321F]";
+const field = "w-full rounded-xl border border-[var(--rl-grid)] bg-[var(--rl-surface)] px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-[var(--rl-red)]";
 
 export default function RdvStartPage({ searchParams }: { searchParams: { err?: string } }) {
   const err = searchParams.err === "server"
     ? "Un souci de notre côté. Réessayez dans un instant, ou écrivez-nous à hello@redlinestudio.agency."
     : searchParams.err ? "Indiquez votre prénom et une adresse email valide." : null;
   return (
-    <main className="min-h-screen bg-[#FBF6EE] text-[#1E1A17]">
+    <main className="min-h-screen bg-[var(--rl-bg)] text-[var(--rl-ink)]">
       <div className="mx-auto max-w-xl px-5 py-12">
         <a href="/" className="text-lg font-semibold">
-          redline <span className="font-normal text-[#6F655C]">studio</span>
+          redline <span className="font-normal text-[var(--rl-muted)]">studio</span>
         </a>
         <h1 className="mt-10 font-serif text-4xl leading-tight md:text-5xl">Réservez 30 minutes sur votre boutique</h1>
-        <p className="mt-3 text-[#6F655C]">
+        <p className="mt-3 text-[var(--rl-muted)]">
           Nous regardons ensemble où vos clientes décrochent : page produit, panier, emails. Vous repartez avec au moins une correction à faire, que vous travailliez avec nous ou non.
         </p>
-        <ul className="mt-5 space-y-1 text-sm text-[#6F655C]">
+        <ul className="mt-5 space-y-1 text-sm text-[var(--rl-muted)]">
           <li>· Nous vous appelons : rien à installer</li>
           <li>· Vous choisissez le créneau à l&apos;étape suivante</li>
           <li>· Confirmation et invitation agenda par email</li>
         </ul>
 
-        {err && <p role="alert" className="mt-8 rounded-2xl bg-[#C8321F]/10 p-5 font-medium text-[#C8321F]">{err}</p>}
+        {err && <p role="alert" className="mt-8 rounded-2xl bg-[color-mix(in_srgb,var(--rl-red)_10%,transparent)] p-5 font-medium text-[var(--rl-red)]">{err}</p>}
 
         <form action={start} className="mt-8 space-y-5">
           <label className="block">
-            <span className="text-sm text-[#6F655C]">Prénom</span>
+            <span className="text-sm text-[var(--rl-muted)]">Prénom</span>
             <input name="name" required autoComplete="given-name" className={field} />
           </label>
           <label className="block">
-            <span className="text-sm text-[#6F655C]">Email</span>
+            <span className="text-sm text-[var(--rl-muted)]">Email</span>
             <input name="email" type="email" required autoComplete="email" className={field} />
           </label>
           <label className="block">
-            <span className="text-sm text-[#6F655C]">Adresse de votre boutique (facultatif, pour préparer l&apos;appel)</span>
+            <span className="text-sm text-[var(--rl-muted)]">Adresse de votre boutique (facultatif, pour préparer l&apos;appel)</span>
             <input name="shop" type="text" inputMode="url" placeholder="votreboutique.fr" className={field} />
           </label>
           <div aria-hidden className="absolute -left-[9999px]">
             <input name="website" tabIndex={-1} autoComplete="off" />
           </div>
-          <button className="w-full rounded-full bg-[#C8321F] py-4 text-base font-semibold text-white hover:bg-[#B32A1F] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C8321F] focus-visible:ring-offset-2 sm:w-auto sm:px-10">
+          <button className="w-full rounded-full bg-[var(--rl-red)] py-4 text-base font-semibold text-white hover:bg-[var(--rl-red-hover)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--rl-red)] focus-visible:ring-offset-2 sm:w-auto sm:px-10">
             Choisir mon créneau →
           </button>
-          <p className="text-xs text-[#6F655C]">Vos informations servent uniquement à préparer et confirmer l&apos;appel.</p>
+          <p className="text-xs text-[var(--rl-muted)]">Vos informations servent uniquement à préparer et confirmer l&apos;appel.</p>
         </form>
       </div>
     </main>

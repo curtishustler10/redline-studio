@@ -18,7 +18,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="font-cormorant font-light text-[64px] md:text-[100px] lg:text-[130px] leading-[0.92] tracking-tight text-[#1C1714] mb-12 md:mb-16"
+          className="font-cormorant font-light text-[64px] md:text-[100px] lg:text-[130px] leading-[0.92] tracking-tight text-[var(--rl-ink)] mb-12 md:mb-16"
         >
           We build<br />
           what your<br />
@@ -47,7 +47,7 @@ export function HeroSection() {
             </a>
             <a
               href="#projects"
-              className="font-syne text-[12px] tracking-[0.25em] uppercase text-[#8A7F6A] hover:text-[#1C1714] transition-colors duration-300"
+              className="font-syne text-[12px] tracking-[0.25em] uppercase text-[#8A7F6A] hover:text-[var(--rl-ink)] transition-colors duration-300"
             >
               View our work
             </a>
@@ -66,7 +66,7 @@ export function HeroSection() {
           <div className="grid grid-cols-3 divide-x divide-[#D4C9B0]">
             {stats.map((stat) => (
               <div key={stat.label} className="py-8 md:py-10 px-6 md:px-10 first:pl-0 last:pr-0">
-                <div className="font-syne font-medium text-3xl md:text-4xl text-[#1C1714] mb-1 leading-none tracking-tight">
+                <div className="font-syne font-medium text-3xl md:text-4xl text-[var(--rl-ink)] mb-1 leading-none tracking-tight">
                   {stat.value}
                 </div>
                 <div className="font-syne text-[9px] md:text-[10px] tracking-[0.3em] uppercase text-[#9A8F7A] mt-2">

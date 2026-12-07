@@ -66,7 +66,7 @@ export function ServicesSection() {
 
               {/* Title */}
               <div className="col-span-11 md:col-span-3">
-                <h3 className="font-syne font-semibold text-xl md:text-2xl text-[#1C1714] leading-snug whitespace-pre-line tracking-tight">
+                <h3 className="font-syne font-semibold text-xl md:text-2xl text-[var(--rl-ink)] leading-snug whitespace-pre-line tracking-tight">
                   {service.title}
                 </h3>
               </div>

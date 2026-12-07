@@ -1,28 +1,28 @@
 import type { Metadata } from 'next'
-import { DM_Serif_Display, Space_Grotesk, Caveat } from 'next/font/google'
+import { Bricolage_Grotesque, Sacramento } from 'next/font/google'
 import './globals.css'
 import { Analytics } from '@vercel/analytics/next'
 import { LangProvider } from '@/components/lang-provider'
 
-// Brand v2 "Fil rouge": DM Serif Display for titles, Space Grotesk for text,
-// Caveat for the short handwritten red notes.
-const display = DM_Serif_Display({
+// Brand v3 "Rose & bordeaux": Bricolage Grotesque everywhere (800 only for the
+// display instance, so every title is heavy like the posts), Sacramento for the
+// single handwritten word.
+const display = Bricolage_Grotesque({
   subsets: ['latin'],
   variable: '--font-display',
-  weight: ['400'],
-  style: ['normal', 'italic'],
+  weight: ['800'],
 })
 
-const body = Space_Grotesk({
+const body = Bricolage_Grotesque({
   subsets: ['latin'],
   variable: '--font-body',
   weight: ['400', '500', '600', '700'],
 })
 
-const hand = Caveat({
+const hand = Sacramento({
   subsets: ['latin'],
   variable: '--font-hand',
-  weight: ['500', '700'],
+  weight: ['400'],
 })
 
 export const metadata: Metadata = {

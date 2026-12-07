@@ -4,7 +4,7 @@ import { groupLines, type DocLine, type DocQuestion, type DocSection } from "@/l
 
 export function ProposalBadge() {
   return (
-    <span className="ml-2 inline-block rounded-full border border-[#C8321F]/40 bg-[var(--rl-surface-2)] px-2 py-0.5 align-middle text-[11px] font-semibold uppercase tracking-wide text-[var(--rl-red)]">
+    <span className="ml-2 inline-block rounded-full border border-[color-mix(in_srgb,var(--rl-red)_40%,transparent)] bg-[var(--rl-surface-2)] px-2 py-0.5 align-middle text-[11px] font-semibold uppercase tracking-wide text-[var(--rl-red)]">
       proposition
     </span>
   );

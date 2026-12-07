@@ -69,7 +69,7 @@ export default function CasePage({ params }: { params: { slug: string } }) {
 
   return (
     <div className="min-h-screen">
-      <header className="sticky top-0 z-50 backdrop-blur bg-[#FBF6EE]/85 border-b border-[var(--rl-line)]">
+      <header className="sticky top-0 z-50 backdrop-blur bg-[color-mix(in_srgb,var(--rl-bg)_85%,transparent)] border-b border-[var(--rl-line)]">
         <div className="mx-auto max-w-6xl px-5 h-14 flex items-center justify-between gap-4">
           <Link href="/" aria-label="Redline Studio, accueil"><Logo className="text-sm" /></Link>
           <div className="flex items-center gap-3">

@@ -28,10 +28,10 @@ export function PagesAdmin({
 
   return (
     <div>
-      <p className="text-sm text-[#6F655C]">
+      <p className="text-sm text-[var(--rl-muted)]">
         {section.pages.length} pages · {plural(live.length, "commentaire")}, {open} à traiter{deleted.length ? ` · ${deleted.length} supprimé${deleted.length > 1 ? "s" : ""}` : ""}
       </p>
-      {groups.length === 0 && <p className="mt-4 text-[#6F655C]">Aucun commentaire pour l’instant.</p>}
+      {groups.length === 0 && <p className="mt-4 text-[var(--rl-muted)]">Aucun commentaire pour l’instant.</p>}
       <div className="mt-4 space-y-6">
         {groups.map((g) => {
           const page = section.pages.find((p) => p.n === g.page);
@@ -49,7 +49,7 @@ export function PagesAdmin({
                   {g.comments.map((c) => (
                     <span
                       key={c.id}
-                      className={`absolute grid h-6 w-6 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-white text-[11px] font-bold text-white shadow ${c.status === "resolved" ? "bg-[#8a969c]" : "bg-[#C8321F]"}`}
+                      className={`absolute grid h-6 w-6 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-white text-[11px] font-bold text-white shadow ${c.status === "resolved" ? "bg-[#8a969c]" : "bg-[var(--rl-red)]"}`}
                       style={{ left: `${c.x}%`, top: `${c.y}%` }}
                     >
                       {numbers.get(c.id)}
@@ -59,13 +59,13 @@ export function PagesAdmin({
               </div>
               <ol className="space-y-3">
                 {g.comments.map((c) => (
-                  <li key={c.id} className="border-l-2 border-[#E03C2D] pl-3 text-sm">
-                    <p className="text-[#6F655C]">
-                      <b className="text-[#1E1A17]">n°&nbsp;{numbers.get(c.id)}</b> · {formatStamp(c.created_at, timeZone)}
+                  <li key={c.id} className="border-l-2 border-[var(--rl-thread)] pl-3 text-sm">
+                    <p className="text-[var(--rl-muted)]">
+                      <b className="text-[var(--rl-ink)]">n°&nbsp;{numbers.get(c.id)}</b> · {formatStamp(c.created_at, timeZone)}
                       {c.updated_at !== c.created_at && ` · modifié le ${formatStamp(c.updated_at, timeZone)}`} ·{" "}
-                      <span className={c.status === "resolved" ? "text-[#1F6F6A]" : "font-semibold text-[#C8321F]"}>{STATUS[c.status]}</span>
+                      <span className={c.status === "resolved" ? "text-[#1F6F6A]" : "font-semibold text-[var(--rl-red)]"}>{STATUS[c.status]}</span>
                     </p>
-                    <p className={`mt-1 whitespace-pre-line ${c.status === "resolved" ? "text-[#6F655C]" : ""}`}>{c.body}</p>
+                    <p className={`mt-1 whitespace-pre-line ${c.status === "resolved" ? "text-[var(--rl-muted)]" : ""}`}>{c.body}</p>
                   </li>
                 ))}
               </ol>
@@ -76,7 +76,7 @@ export function PagesAdmin({
       {deleted.length > 0 && (
         <details className="mt-6">
           <summary className="cursor-pointer text-sm">Supprimés par la cliente ({deleted.length})</summary>
-          <ul className="mt-3 space-y-2 text-sm text-[#6F655C]">
+          <ul className="mt-3 space-y-2 text-sm text-[var(--rl-muted)]">
             {deleted.map((c) => (
               <li key={c.id} className="border-l-2 border-[#E4D8C6] pl-3">
                 {c.label} · supprimé le {formatStamp(c.deleted_at!, timeZone)}

@@ -15,26 +15,28 @@ const config: Config = {
   	extend: {
   		fontFamily: {
   			sans: ['var(--font-body)', 'system-ui', 'sans-serif'],
-  			display: ['var(--font-display)', 'Georgia', 'serif'],
+  			display: ['var(--font-display)', 'system-ui', 'sans-serif'],
   			hand: ['var(--font-hand)', 'cursive'],
-  			serif: ['var(--font-display)', 'Georgia', 'serif'],
+  			serif: ['var(--font-display)', 'system-ui', 'sans-serif'],
   			// Legacy aliases kept while components migrate to sans/display: `font-syne`
-  			// (bold section headings) now renders Space Grotesk, `font-cormorant` DM Serif.
+  			// renders the body face, `font-cormorant` the display face (Bricolage 800).
   			syne: ['var(--font-body)', 'system-ui', 'sans-serif'],
-  			cormorant: ['var(--font-display)', 'Georgia', 'serif'],
+  			cormorant: ['var(--font-display)', 'system-ui', 'sans-serif'],
   			mono: ['ui-monospace', 'SFMono-Regular', 'monospace'],
   			jetbrains: ['ui-monospace', 'SFMono-Regular', 'monospace'],
   		},
   		colors: {
   			redline: {
-  				DEFAULT: '#C8321F',
-  				thread: '#E03C2D',
-  				deep: '#B32A1F',
+  				DEFAULT: 'var(--rl-red)',
+  				thread: 'var(--rl-thread)',
+  				deep: 'var(--rl-red-hover)',
   			},
-  			ink: '#1E1A17',
-  			paper: '#FBF6EE',
-  			cream: '#F3E9DA',
-  			lagoon: '#1F8A84',
+  			ink: 'var(--rl-ink)',
+  			paper: 'var(--rl-bg)',
+  			cream: 'var(--rl-surface-2)',
+  			lagoon: 'var(--rl-lagoon)',
+  			rose: 'var(--rl-rose)',
+  			bordeaux: 'var(--rl-bordeaux)',
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

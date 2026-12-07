@@ -64,7 +64,7 @@ const COPY = {
   },
 };
 
-const field = "w-full rounded-xl border border-[#E4D8C6] bg-white px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-[#C8321F]";
+const field = "w-full rounded-xl border border-[var(--rl-grid)] bg-[var(--rl-surface)] px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-[var(--rl-red)]";
 
 export default async function RdvPage({ params, searchParams }: { params: { token: string }; searchParams: { tz?: string; ok?: string; err?: string } }) {
   const lead = await findLeadByToken(params.token);
@@ -86,39 +86,39 @@ export default async function RdvPage({ params, searchParams }: { params: { toke
   const err = searchParams.err ? t.err[searchParams.err] : null;
 
   return (
-    <main className="min-h-screen bg-[#FBF6EE] text-[#1E1A17]">
+    <main className="min-h-screen bg-[var(--rl-bg)] text-[var(--rl-ink)]">
       <div className="mx-auto max-w-2xl px-5 py-12">
         <p className="text-lg font-semibold">
-          redline <span className="font-normal text-[#6F655C]">studio</span>
+          redline <span className="font-normal text-[var(--rl-muted)]">studio</span>
         </p>
 
-        <p className="mt-10 text-[#6F655C]">{t.hello(firstName)}</p>
+        <p className="mt-10 text-[var(--rl-muted)]">{t.hello(firstName)}</p>
         <h1 className="mt-1 font-serif text-4xl leading-tight md:text-5xl">{t.title}</h1>
-        <p className="mt-3 text-[#6F655C]">{t.sub}</p>
+        <p className="mt-3 text-[var(--rl-muted)]">{t.sub}</p>
 
-        {ok && <p role="status" className="mt-8 rounded-2xl bg-[#1F8A84]/10 p-5 font-medium">{ok}</p>}
-        {err && <p role="alert" className="mt-8 rounded-2xl bg-[#C8321F]/10 p-5 font-medium text-[#C8321F]">{err}</p>}
+        {ok && <p role="status" className="mt-8 rounded-2xl bg-[color-mix(in_srgb,var(--rl-lagoon)_10%,transparent)] p-5 font-medium">{ok}</p>}
+        {err && <p role="alert" className="mt-8 rounded-2xl bg-[color-mix(in_srgb,var(--rl-red)_10%,transparent)] p-5 font-medium text-[var(--rl-red)]">{err}</p>}
 
         {current && (
-          <div className="mt-8 rounded-2xl bg-[#1E1A17] p-5 text-[#FBF6EE]">
-            <p className="text-sm text-[#B9AEA2]">{t.current}</p>
+          <div className="mt-8 rounded-2xl bg-[var(--rl-ink)] p-5 text-[var(--rl-bg)]">
+            <p className="text-sm text-[var(--rl-rose)]">{t.current}</p>
             <p className="mt-1 text-xl font-semibold">{formatWhen(new Date(current.starts_at), zone, lead.lang).full}</p>
-            <p className="mt-2 text-sm text-[#B9AEA2]">{t.move}</p>
+            <p className="mt-2 text-sm text-[var(--rl-rose)]">{t.move}</p>
           </div>
         )}
 
         <form method="get" className="mt-8 flex flex-wrap items-end gap-3 text-sm">
           <label className="flex-1 min-w-[12rem]">
-            <span className="text-[#6F655C]">{t.zone}</span>
+            <span className="text-[var(--rl-muted)]">{t.zone}</span>
             <select name="tz" defaultValue={zone} className={field}>
               {zones.map((z) => <option key={z.id} value={z.id}>{z.label}</option>)}
             </select>
           </label>
-          <button className="rounded-full border border-[#1E1A17] px-5 py-3 font-medium hover:bg-[#1E1A17] hover:text-[#FBF6EE]">{t.change}</button>
+          <button className="rounded-full border border-[var(--rl-ink)] px-5 py-3 font-medium hover:bg-[var(--rl-ink)] hover:text-[var(--rl-bg)]">{t.change}</button>
         </form>
 
         {days.length === 0 ? (
-          <p className="mt-8 rounded-2xl border border-[#E4D8C6] bg-white p-5">{t.none}</p>
+          <p className="mt-8 rounded-2xl border border-[var(--rl-grid)] bg-[var(--rl-surface)] p-5">{t.none}</p>
         ) : (
           <form action={bookSlot} className="mt-8 space-y-8">
             <input type="hidden" name="token" value={params.token} />
@@ -130,7 +130,7 @@ export default async function RdvPage({ params, searchParams }: { params: { toke
                   {d.slots.map((s) => (
                     <label key={s.toISOString()} className="cursor-pointer">
                       <input type="radio" name="slot" value={s.toISOString()} required className="peer sr-only" />
-                      <span className="inline-block rounded-full border border-[#E4D8C6] bg-white px-4 py-2 text-sm transition-colors peer-checked:border-[#C8321F] peer-checked:bg-[#C8321F] peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-[#C8321F] peer-focus-visible:ring-offset-2 hover:border-[#1E1A17]">
+                      <span className="inline-block rounded-full border border-[var(--rl-grid)] bg-[var(--rl-surface)] px-4 py-2 text-sm transition-colors peer-checked:border-[var(--rl-red)] peer-checked:bg-[var(--rl-red)] peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-[var(--rl-red)] peer-focus-visible:ring-offset-2 hover:border-[var(--rl-ink)]">
                         {utcToZoned(s, zone).time}
                       </span>
                     </label>
@@ -139,10 +139,10 @@ export default async function RdvPage({ params, searchParams }: { params: { toke
               </fieldset>
             ))}
             <label className="block">
-              <span className="text-sm text-[#6F655C]">{t.phone}</span>
+              <span className="text-sm text-[var(--rl-muted)]">{t.phone}</span>
               <input name="phone" type="tel" required autoComplete="tel" defaultValue={lead.phone ?? ""} className={field} />
             </label>
-            <button className="w-full rounded-full bg-[#C8321F] py-4 text-base font-semibold text-white hover:bg-[#B32A1F] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C8321F] focus-visible:ring-offset-2 sm:w-auto sm:px-10">
+            <button className="w-full rounded-full bg-[var(--rl-red)] py-4 text-base font-semibold text-white hover:bg-[var(--rl-red-hover)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--rl-red)] focus-visible:ring-offset-2 sm:w-auto sm:px-10">
               {t.book}
             </button>
           </form>

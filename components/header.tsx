@@ -40,7 +40,7 @@ export function Header() {
           {/* Logo + location */}
           <div className="flex items-center gap-6 md:gap-10">
             <a href="/" className="group">
-              <Logo className="text-[15px] md:text-[16px] text-[#1C1714] group-hover:opacity-80 transition-opacity" />
+              <Logo className="text-[15px] md:text-[16px] text-[var(--rl-ink)] group-hover:opacity-80 transition-opacity" />
             </a>
             <span className="hidden md:block font-syne text-[9px] tracking-[0.3em] uppercase text-[#9A8F7A]">
               Paris · Gold Coast Digital Studio
@@ -62,7 +62,7 @@ export function Header() {
 
           {/* Mobile hamburger */}
           <button
-            className="md:hidden text-[#9A8F7A] hover:text-[#1C1714] transition-colors"
+            className="md:hidden text-[#9A8F7A] hover:text-[var(--rl-ink)] transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -85,14 +85,14 @@ export function Header() {
                   <button
                     key={item}
                     onClick={() => scrollTo(item)}
-                    className="font-syne text-[11px] tracking-[0.25em] uppercase text-[#8A7F6A] hover:text-[#1C1714] transition-colors text-left"
+                    className="font-syne text-[11px] tracking-[0.25em] uppercase text-[#8A7F6A] hover:text-[var(--rl-ink)] transition-colors text-left"
                   >
                     {item}
                   </button>
                 ))}
                 <a
                   href="mailto:hello@redlinestudio.agency"
-                  className="font-syne text-[11px] tracking-[0.25em] uppercase text-[#1C1714] border-b border-[#C41F1F] pb-1 w-fit mt-2"
+                  className="font-syne text-[11px] tracking-[0.25em] uppercase text-[var(--rl-ink)] border-b border-[#C41F1F] pb-1 w-fit mt-2"
                 >
                   Get in touch
                 </a>

@@ -77,8 +77,8 @@ export function ChatWidget() {
           >
             {/* Header */}
             <div className="flex items-center justify-between px-5 py-4 border-b border-[#D4C9B0]">
-              <Logo className="text-[13px] text-[#1C1714]" />
-              <button onClick={handleClose} className="text-[#9A8F7A] hover:text-[#1C1714] transition-colors">
+              <Logo className="text-[13px] text-[var(--rl-ink)]" />
+              <button onClick={handleClose} className="text-[#9A8F7A] hover:text-[var(--rl-ink)] transition-colors">
                 <X className="w-4 h-4" />
               </button>
             </div>
@@ -87,7 +87,7 @@ export function ChatWidget() {
             <div className="px-5 py-5 min-h-[180px]">
               {step === "select" && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-                  <p className="font-syne font-semibold text-[15px] text-[#1C1714] leading-snug mb-1">
+                  <p className="font-syne font-semibold text-[15px] text-[var(--rl-ink)] leading-snug mb-1">
                     Hey there.
                   </p>
                   <p className="font-syne text-[12px] text-[#8A7F6A] leading-relaxed mb-6">
@@ -102,7 +102,7 @@ export function ChatWidget() {
                       <button
                         key={label}
                         onClick={action}
-                        className="group flex items-center justify-between px-4 py-3 border border-[#D4C9B0] hover:border-[#C41F1F] text-[#1C1714] hover:text-[#C41F1F] transition-all duration-200 text-left"
+                        className="group flex items-center justify-between px-4 py-3 border border-[#D4C9B0] hover:border-[#C41F1F] text-[var(--rl-ink)] hover:text-[#C41F1F] transition-all duration-200 text-left"
                       >
                         <span className="font-syne text-[11px] tracking-[0.15em] uppercase">{label}</span>
                         <ArrowRight className="w-3 h-3 opacity-40 group-hover:opacity-100 transition-opacity" />
@@ -114,7 +114,7 @@ export function ChatWidget() {
 
               {step === "form" && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-                  <p className="font-syne font-semibold text-[15px] text-[#1C1714] mb-1">Get a quote</p>
+                  <p className="font-syne font-semibold text-[15px] text-[var(--rl-ink)] mb-1">Get a quote</p>
                   <p className="font-syne text-[12px] text-[#8A7F6A] mb-5">A few quick details:</p>
                   <div className="flex flex-col gap-3">
                     <input
@@ -123,19 +123,19 @@ export function ChatWidget() {
                       placeholder="Your name"
                       value={form.name}
                       onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
-                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[#1C1714] placeholder-[#C0B8A8] py-2 transition-colors"
+                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[var(--rl-ink)] placeholder-[#C0B8A8] py-2 transition-colors"
                     />
                     <input
                       type="email"
                       placeholder="Your email"
                       value={form.email}
                       onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
-                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[#1C1714] placeholder-[#C0B8A8] py-2 transition-colors"
+                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[var(--rl-ink)] placeholder-[#C0B8A8] py-2 transition-colors"
                     />
                     <select
                       value={form.service}
                       onChange={(e) => setForm((f) => ({ ...f, service: e.target.value }))}
-                      className="w-full bg-[#F2EAD3] border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[#1C1714] py-2 transition-colors cursor-pointer"
+                      className="w-full bg-[#F2EAD3] border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[var(--rl-ink)] py-2 transition-colors cursor-pointer"
                     >
                       <option value="">What do you need?</option>
                       {SERVICES.map((s) => <option key={s} value={s}>{s}</option>)}
@@ -145,7 +145,7 @@ export function ChatWidget() {
                       value={form.message}
                       onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}
                       rows={2}
-                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[#1C1714] placeholder-[#C0B8A8] py-2 resize-none transition-colors"
+                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[var(--rl-ink)] placeholder-[#C0B8A8] py-2 resize-none transition-colors"
                     />
                     {error && <p className="font-syne text-[11px] text-[#C41F1F]">{error}</p>}
                     <button
@@ -161,7 +161,7 @@ export function ChatWidget() {
 
               {step === "work" && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-                  <p className="font-syne font-semibold text-[15px] text-[#1C1714] mb-1">Our work</p>
+                  <p className="font-syne font-semibold text-[15px] text-[var(--rl-ink)] mb-1">Our work</p>
                   <p className="font-syne text-[12px] text-[#8A7F6A] mb-5">Recent projects:</p>
                   <div className="flex flex-col gap-2 mb-5">
                     {PROJECTS.map(({ name, url, desc }) => (
@@ -173,7 +173,7 @@ export function ChatWidget() {
                         className="group flex items-center justify-between px-4 py-3 border border-[#D4C9B0] hover:border-[#C41F1F] transition-colors"
                       >
                         <div>
-                          <div className="font-syne text-[11px] tracking-[0.1em] uppercase text-[#1C1714] group-hover:text-[#C41F1F] transition-colors">{name}</div>
+                          <div className="font-syne text-[11px] tracking-[0.1em] uppercase text-[var(--rl-ink)] group-hover:text-[#C41F1F] transition-colors">{name}</div>
                           <div className="font-syne text-[10px] text-[#9A8F7A] mt-0.5">{desc}</div>
                         </div>
                         <ArrowRight className="w-3 h-3 text-[#C0B8A8] group-hover:text-[#C41F1F] transition-colors" />
@@ -191,7 +191,7 @@ export function ChatWidget() {
 
               {step === "question" && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-                  <p className="font-syne font-semibold text-[15px] text-[#1C1714] mb-1">Ask a question</p>
+                  <p className="font-syne font-semibold text-[15px] text-[var(--rl-ink)] mb-1">Ask a question</p>
                   <p className="font-syne text-[12px] text-[#8A7F6A] mb-5">We’ll reply by email:</p>
                   <div className="flex flex-col gap-3">
                     <textarea
@@ -200,14 +200,14 @@ export function ChatWidget() {
                       value={form.message}
                       onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}
                       rows={3}
-                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[#1C1714] placeholder-[#C0B8A8] py-2 resize-none transition-colors"
+                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[var(--rl-ink)] placeholder-[#C0B8A8] py-2 resize-none transition-colors"
                     />
                     <input
                       type="email"
                       placeholder="Your email"
                       value={form.email}
                       onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
-                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[#1C1714] placeholder-[#C0B8A8] py-2 transition-colors"
+                      className="w-full bg-transparent border-b border-[#D4C9B0] focus:border-[#C41F1F] outline-none font-syne text-[12px] text-[var(--rl-ink)] placeholder-[#C0B8A8] py-2 transition-colors"
                     />
                     {error && <p className="font-syne text-[11px] text-[#C41F1F]">{error}</p>}
                     <button
@@ -230,13 +230,13 @@ export function ChatWidget() {
                   <div className="w-10 h-10 bg-[#C41F1F] flex items-center justify-center mb-4">
                     <span className="text-[#F2EAD3] text-lg">✦</span>
                   </div>
-                  <p className="font-cormorant font-light italic text-2xl text-[#1C1714] mb-2">Got it.</p>
+                  <p className="font-cormorant font-light italic text-2xl text-[var(--rl-ink)] mb-2">Got it.</p>
                   <p className="font-syne text-[12px] text-[#8A7F6A] leading-relaxed max-w-[220px]">
                     Curtis will be in touch within 24 hours.
                   </p>
                   <button
                     onClick={handleClose}
-                    className="mt-6 font-syne text-[10px] tracking-[0.25em] uppercase text-[#9A8F7A] hover:text-[#1C1714] transition-colors"
+                    className="mt-6 font-syne text-[10px] tracking-[0.25em] uppercase text-[#9A8F7A] hover:text-[var(--rl-ink)] transition-colors"
                   >
                     Close
                   </button>

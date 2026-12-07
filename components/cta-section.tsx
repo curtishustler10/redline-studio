@@ -19,7 +19,7 @@ export function CTASection() {
             Start a project
           </span>
 
-          <h2 className="font-cormorant font-light text-[52px] md:text-[72px] lg:text-[88px] text-[#1C1714] leading-[0.95] tracking-tight mb-10">
+          <h2 className="font-cormorant font-light text-[52px] md:text-[72px] lg:text-[88px] text-[var(--rl-ink)] leading-[0.95] tracking-tight mb-10">
             Have a project<br />in mind?
           </h2>
 

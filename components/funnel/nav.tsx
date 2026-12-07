@@ -27,7 +27,7 @@ export function FunnelNav() {
   return (
     <header className="fixed top-0 inset-x-0 z-50">
       <div className="h-[3px] bg-[var(--rl-red)]" style={{ width: `${progress}%` }} />
-      <div className="backdrop-blur bg-[#FBF6EE]/85 border-b border-[var(--rl-line)]">
+      <div className="backdrop-blur bg-[color-mix(in_srgb,var(--rl-bg)_85%,transparent)] border-b border-[var(--rl-line)]">
         <div className="mx-auto max-w-6xl px-5 h-14 flex items-center justify-between gap-4">
           <Logo className="text-sm" />
           <div className="flex items-center gap-3">

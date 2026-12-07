@@ -65,7 +65,7 @@ export function ProcessSection() {
 
               {/* Content */}
               <div className="col-span-10 md:col-span-7 pt-2 md:pt-4">
-                <h3 className="font-syne font-semibold text-xl md:text-2xl text-[#1C1714] mb-4 leading-snug tracking-tight">
+                <h3 className="font-syne font-semibold text-xl md:text-2xl text-[var(--rl-ink)] mb-4 leading-snug tracking-tight">
                   {step.title}
                 </h3>
                 <p className="font-syne text-[#8A7F6A] text-sm leading-relaxed max-w-lg">

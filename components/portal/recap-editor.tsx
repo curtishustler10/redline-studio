@@ -29,7 +29,7 @@ type Status =
 const WHO: Record<UpdatedBy, string> = { client: "par toi", admin: "par Redline Studio", seed: "version de départ" };
 
 const field =
-  "w-full rounded-lg border border-[var(--rl-line)] bg-white px-3 py-2 text-[16px] leading-relaxed outline-none transition-colors focus:border-[var(--rl-red)] focus-visible:ring-2 focus-visible:ring-[#C8321F]/20";
+  "w-full rounded-lg border border-[var(--rl-line)] bg-white px-3 py-2 text-[16px] leading-relaxed outline-none transition-colors focus:border-[var(--rl-red)] focus-visible:ring-2 focus-visible:ring-[color-mix(in_srgb,var(--rl-red)_20%,transparent)]";
 
 const ERRORS: Record<Exclude<SaveResponse, { ok: true }>["error"], string> = {
   conflict:
@@ -79,10 +79,10 @@ function PreviewViewer({ preview, src, onClose }: { preview: DocPreview; src: st
     };
   }, [onClose]);
   return (
-    <div role="dialog" aria-modal="true" aria-label={preview.title} className="fixed inset-0 z-50 overflow-y-auto bg-[#1E1A17]/90" onClick={onClose}>
-      <div className="sticky top-0 z-10 flex items-center justify-between gap-3 bg-[#1E1A17] px-4 py-3 text-[#FBF6EE]">
+    <div role="dialog" aria-modal="true" aria-label={preview.title} className="fixed inset-0 z-50 overflow-y-auto bg-[color-mix(in_srgb,var(--rl-ink)_90%,transparent)]" onClick={onClose}>
+      <div className="sticky top-0 z-10 flex items-center justify-between gap-3 bg-[var(--rl-ink)] px-4 py-3 text-[var(--rl-bg)]">
         <p className="min-w-0 truncate text-sm font-medium">{preview.title}</p>
-        <button ref={close} type="button" onClick={onClose} className="shrink-0 rounded-full bg-[#FBF6EE] px-4 py-1.5 text-sm font-semibold text-[#1E1A17]">
+        <button ref={close} type="button" onClick={onClose} className="shrink-0 rounded-full bg-[var(--rl-bg)] px-4 py-1.5 text-sm font-semibold text-[var(--rl-ink)]">
           Fermer
         </button>
       </div>
@@ -185,7 +185,7 @@ export function RecapEditor({ projectSlug, timeZone, document: doc, initialStamp
           Dernière modification : <span className="text-[var(--rl-ink)]">{base.stamp}</span>, {WHO[base.updatedBy]}
         </p>
         {previews ? (
-          <p className="mt-5 rounded-2xl border border-[#C8321F]/30 bg-[var(--rl-surface-2)] px-4 py-3.5 leading-relaxed">
+          <p className="mt-5 rounded-2xl border border-[color-mix(in_srgb,var(--rl-red)_30%,transparent)] bg-[var(--rl-surface-2)] px-4 py-3.5 leading-relaxed">
             <strong className="font-semibold">Ce sont des propositions : aucun de ces e-mails n&apos;est en ligne pour l&apos;instant.</strong> Touche un aperçu
             pour le voir en entier, puis note dessous ce que tu veux changer ou ton avis.
           </p>
@@ -287,7 +287,7 @@ export function RecapEditor({ projectSlug, timeZone, document: doc, initialStamp
                             aria-hidden
                             className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white via-white/80 to-transparent"
                           />
-                          <span className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#1E1A17] px-4 py-1.5 text-[13px] font-semibold text-[#FBF6EE] group-hover:bg-[var(--rl-red)]">
+                          <span className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[var(--rl-ink)] px-4 py-1.5 text-[13px] font-semibold text-[var(--rl-bg)] group-hover:bg-[var(--rl-red)]">
                             Voir en entier<span className="sr-only"> : {p.title}</span>
                           </span>
                         </button>
@@ -359,7 +359,7 @@ export function RecapEditor({ projectSlug, timeZone, document: doc, initialStamp
       {viewing && <PreviewViewer preview={viewing} src={imageSrc(viewing)} onClose={closeViewer} />}
 
       {active && (
-        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--rl-line)] bg-[#FBF6EE]/95 backdrop-blur">
+        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--rl-line)] bg-[color-mix(in_srgb,var(--rl-bg)_95%,transparent)] backdrop-blur">
           <div className="mx-auto flex max-w-3xl flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
             <div aria-live="polite" className="min-h-[1.25rem] text-sm">
               {status.kind === "error" ? (

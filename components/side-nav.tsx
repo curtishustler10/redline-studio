@@ -89,7 +89,7 @@ export function SideNav() {
                 className={`font-syne text-[9px] tracking-[0.3em] uppercase whitespace-nowrap transition-all duration-300 ${
                   isActive
                     ? "text-[#C41F1F] opacity-100"
-                    : "text-[#C0B8A8] opacity-0 group-hover:opacity-100 group-hover:text-[#1C1714]"
+                    : "text-[#C0B8A8] opacity-0 group-hover:opacity-100 group-hover:text-[var(--rl-ink)]"
                 }`}
               >
                 {label}

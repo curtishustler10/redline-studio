@@ -57,14 +57,14 @@ export const FENUA_READER_THEME: ReaderTheme = {
 };
 
 export const REDLINE_READER_THEME: ReaderTheme = {
-  ink: "#1E1A17",
-  accent: "#E03C2D",
+  ink: "var(--rl-ink)",
+  accent: "var(--rl-thread)",
   onAccent: "#fff",
-  link: "#C8321F",
-  soft: "#F3E9DA",
-  text: "#1E1A17",
-  muted: "#6F655C",
-  line: "rgba(30, 26, 23, 0.12)",
+  link: "var(--rl-red)",
+  soft: "var(--rl-surface-2)",
+  text: "var(--rl-ink)",
+  muted: "var(--rl-muted)",
+  line: "rgba(70,21,26, 0.12)",
   display: "var(--font-display)",
 };
 

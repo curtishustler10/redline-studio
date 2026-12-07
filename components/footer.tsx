@@ -17,7 +17,7 @@ export function Footer() {
 
           {/* Logo */}
           <a href="/">
-            <Logo className="text-[14px] text-[#1C1714] hover:opacity-80 transition-opacity" />
+            <Logo className="text-[14px] text-[var(--rl-ink)] hover:opacity-80 transition-opacity" />
           </a>
 
           {/* Social links */}
