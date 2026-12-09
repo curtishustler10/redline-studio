@@ -8,8 +8,8 @@ const fr = {
   },
   hero: {
     kicker: "Agence digitale · sites, présence en ligne, outils de gestion",
-    titleA: "Vos clients agissent seuls,",
-    titleB: "vous suivez\u00A0tout.",
+    titleA: "Votre digital doit vous rapporter.",
+    titleB: "On s’en\u00A0assure.",
     sub: "Nous faisons des sites où vos clients réservent, commandent ou demandent un devis tout seuls, une présence en ligne qui mène au bon endroit, et les outils pour tout suivre sans tableau à la main. Audit offert sous 48\u00A0h.",
     cta: "Commencer le diagnostic",
     chips: ["2 minutes", "Gratuit", "Résultat immédiat"],
@@ -309,8 +309,8 @@ const en = {
   },
   hero: {
     kicker: "Digital agency · websites, online presence, management tools",
-    titleA: "Your customers act on their own,",
-    titleB: "you keep track of\u00A0it\u00A0all.",
+    titleA: "Your digital should pay you back.",
+    titleB: "We make sure it\u00A0does.",
     sub: "We build websites where your customers book, order or ask for a quote on their own, an online presence that leads to the right place, and the tools to track it all without spreadsheets. Free audit within 48\u00A0h.",
     cta: "Start the diagnostic",
     chips: ["2 minutes", "Free", "Instant result"],
