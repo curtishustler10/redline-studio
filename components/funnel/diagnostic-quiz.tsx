@@ -11,7 +11,6 @@ import {
   type DiagnosticResult,
   type Zone,
 } from "@/lib/diagnostic";
-import { SIM_MODE_EVENT } from "@/lib/constants";
 
 type Phase = "intro" | "type" | "quiz" | "result";
 type BizType = "ecommerce" | "b2b" | "services";
@@ -41,8 +40,6 @@ export function FunnelDiagnosticQuiz({ autoStart = false }: { autoStart?: boolea
 
   function selectType(type: BizType) {
     setBizType(type);
-    // Pre-select the matching revenue-simulator mode (services maps to B2B).
-    window.dispatchEvent(new CustomEvent(SIM_MODE_EVENT, { detail: type === "ecommerce" ? "ecommerce" : "b2b" }));
     setAnswers([]);
     setStep(0);
     setPhase("quiz");

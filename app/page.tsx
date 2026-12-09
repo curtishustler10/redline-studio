@@ -3,7 +3,6 @@ import { FunnelHero } from "@/components/funnel/hero";
 import { FunnelServices } from "@/components/funnel/services";
 import { FunnelDiagnostic } from "@/components/funnel/diagnostic";
 import { FunnelBriques } from "@/components/funnel/briques";
-import { FunnelSimulator } from "@/components/funnel/simulator";
 import { FunnelCases } from "@/components/funnel/cases";
 import { FunnelMethod } from "@/components/funnel/method";
 import { FunnelOffers } from "@/components/funnel/offers";
@@ -19,14 +18,13 @@ export default function Home() {
       <main className="relative isolate">
         <ScrollThread />
         {/* The three service families right after the promise, then proof and offers: visitors from a prospection email
-            decide on these two; the diagnostic and simulator follow for the curious. */}
+            decide on these two; the diagnostic follows for the curious. */}
         <FunnelHero />
         <FunnelServices />
         <FunnelCases />
         <FunnelOffers />
         <FunnelDiagnostic />
         <FunnelBriques />
-        <FunnelSimulator />
         <FunnelMethod />
       </main>
       <FunnelFooter />

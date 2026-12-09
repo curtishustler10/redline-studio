@@ -2,7 +2,7 @@ export type Lang = "fr" | "en";
 
 const fr = {
   nav: {
-    items: ["Bienvenue", "Diagnostic", "Les 5 axes", "Simulateur", "Réalisations", "Ce que vous recevez", "La méthode", "Offres"],
+    items: ["Bienvenue", "Diagnostic", "Les 5 axes", "Réalisations", "Ce que vous recevez", "La méthode", "Offres"],
     cta: "Réserver un appel",
     portal: "Mon projet",
   },
@@ -128,7 +128,7 @@ const fr = {
       submit: "Recevoir mon plan",
       sending: "Envoi…",
       successTitle: "C'est noté ✅",
-      successBody: "Nous vous répondons sous 24 h (jours ouvrés) avec votre plan. Un email de confirmation vient de partir. En attendant, jouez avec le simulateur ci-dessous.",
+      successBody: "Nous vous répondons sous 24 h (jours ouvrés) avec votre plan. Un email de confirmation vient de partir.",
       error: "Une erreur est survenue. Réessayez, ou écrivez-nous directement sur WhatsApp.",
       privacy: "Pas de spam. Vos infos servent uniquement à préparer votre diagnostic.",
       restart: "Refaire le test",
@@ -144,29 +144,6 @@ const fr = {
       { n: "04", title: "SEO local", body: "Fiche Google, mots-clés de proximité, avis : vous apparaissez là où vos clients cherchent." },
       { n: "05", title: "Acquisition", body: "Publicité ciblée quand c'est pertinent, pour amorcer la pompe et accélérer les résultats." },
     ],
-  },
-  simulator: {
-    title: "Simulateur de chiffre d'affaires",
-    sub: "Réglez vos chiffres. Voyez l'écart entre un site seul et un écosystème complet.",
-    modes: { ecommerce: "E-commerce", b2b: "B2B" },
-    repeatToggle: "Rétention & fréquence",
-    inputs: {
-      visitors: "Visiteurs / mois",
-      capture: "Taux de capture",
-      conversion: "Taux de conversion",
-      basket: "Panier moyen",
-      frequency: "Fréquence d'achat / an",
-      retention: "Rétention",
-    },
-    outputs: {
-      leads: "Leads captés",
-      clients: "Clients",
-      monthly: "CA mensuel",
-      yearly: "CA annuel",
-    },
-    compareSite: "Site seul",
-    compareEco: "Écosystème Redline",
-    note: "Estimation indicative basée sur vos réglages. Les résultats réels dépendent de votre marché et de votre budget marketing.",
   },
   cases: {
     kicker: "Études de cas",
@@ -303,7 +280,7 @@ const fr = {
 
 const en = {
   nav: {
-    items: ["Welcome", "Diagnostic", "The 5 pillars", "Simulator", "Our work", "What you get", "The method", "Offers"],
+    items: ["Welcome", "Diagnostic", "The 5 pillars", "Our work", "What you get", "The method", "Offers"],
     cta: "Book a call",
     portal: "My project",
   },
@@ -429,7 +406,7 @@ const en = {
       submit: "Get my plan",
       sending: "Sending…",
       successTitle: "Got it ✅",
-      successBody: "We'll reply within 24 hours (business days) with your plan. A confirmation email is on its way. Meanwhile, play with the simulator below.",
+      successBody: "We'll reply within 24 hours (business days) with your plan. A confirmation email is on its way.",
       error: "Something went wrong. Try again, or message us directly on WhatsApp.",
       privacy: "No spam. Your details are only used to prepare your diagnostic.",
       restart: "Retake the test",
@@ -445,29 +422,6 @@ const en = {
       { n: "04", title: "Local SEO", body: "Google profile, local keywords, reviews: you show up where your customers search." },
       { n: "05", title: "Acquisition", body: "Targeted ads when it makes sense, to prime the pump and speed up results." },
     ],
-  },
-  simulator: {
-    title: "Revenue simulator",
-    sub: "Set your numbers. See the gap between a website alone and a full ecosystem.",
-    modes: { ecommerce: "E-commerce", b2b: "B2B" },
-    repeatToggle: "Retention & frequency",
-    inputs: {
-      visitors: "Visitors / month",
-      capture: "Capture rate",
-      conversion: "Conversion rate",
-      basket: "Average basket",
-      frequency: "Purchases / year",
-      retention: "Retention",
-    },
-    outputs: {
-      leads: "Leads captured",
-      clients: "Customers",
-      monthly: "Monthly revenue",
-      yearly: "Annual revenue",
-    },
-    compareSite: "Website alone",
-    compareEco: "Redline ecosystem",
-    note: "Indicative estimate based on your settings. Real results depend on your market and marketing budget.",
   },
   cases: {
     kicker: "Case studies",

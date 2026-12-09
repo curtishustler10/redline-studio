@@ -13,7 +13,7 @@ import { placeFil } from "@/components/logo";
 
 const MIN_WIDTH = 1280;
 const CONTENT_MAX = 1152; // max-w-6xl
-const WAYPOINTS = ["diagnostic", "briques", "simulateur", "cas", "livrables", "methode"];
+const WAYPOINTS = ["diagnostic", "briques", "cas", "livrables", "methode"];
 const FINALE = "closing";
 const KNOT_SCALE = 1.7;
 
